@@ -1,0 +1,22 @@
+@page
+@model Wt8RazorPages_pekarskaya.Pages.Students.EditModel
+<div class="container mt-4">
+    <h2>Редактировать студента</h2>
+    <form method="post" class="col-md-6">
+        <input type="hidden" asp-for="Student.Id" />
+        <div class="mb-3">
+            <label asp-for="Student.FullName" class="form-label">ФИО</label>
+            <input asp-for="Student.FullName" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Student.Group" class="form-label">Группа</label>
+            <input asp-for="Student.Group" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Student.AverageGrade" class="form-label">Средний балл</label>
+            <input asp-for="Student.AverageGrade" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-warning">Сохранить</button>
+        <a asp-page="/Students/Index" class="btn btn-secondary">Назад</a>
+    </form>
+</div>

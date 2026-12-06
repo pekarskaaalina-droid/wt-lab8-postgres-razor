@@ -1,0 +1,38 @@
+@page
+@model Wt8RazorPages_pekarskaya.Pages.Students.IndexModel
+@{
+    ViewData["Title"] = "Студенты";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-danger">Список студентов</h2>
+    
+    <table class="table table-striped table-hover shadow-sm rounded">
+        <thead class="table-dark">
+            <tr>
+                <th>ФИО</th>
+                <th>Группа</th>
+                <th>Средний балл</th>
+                <th>Статус</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var student in Model.Students)
+            {
+                <tr>
+                    <td>@student.FullName</td>
+                    <td>@student.Group</td>
+                    <td>@student.AverageGrade</td>
+                    <td>@(student.IsActive ? "Активен" : "Неактивен")</td>
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@student.Id" class="btn btn-sm btn-warning">Изменить</a>
+                        <a asp-page="./Delete" asp-route-id="@student.Id" class="btn btn-sm btn-danger">Удалить</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a asp-page="./Create" class="btn btn-success mt-3">Добавить студента</a>
+</div>
