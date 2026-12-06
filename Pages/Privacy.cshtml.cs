@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace Wt8RazorPages_pekarskaya.Pages;
+namespace Wt12Auth_pekarskaya.Pages;
 
 public class PrivacyModel : PageModel
 {

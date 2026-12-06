@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace Wt8RazorPages_pekarskaya.Migrations
+namespace Wt12Auth_pekarskaya.Migrations
 {
     /// <inheritdoc />
     public partial class AddDescription : Migration

@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Wt8RazorPages_pekarskaya.Models;
+namespace Wt12Auth_pekarskaya.Models;
 
 public class Student
 {

@@ -1,0 +1,17 @@
+@page
+@model Wt12Auth_pekarskaya.Pages.Profile.IndexModel
+@{ ViewData["Title"] = "Профиль"; }
+<div class="container mt-5">
+    <div class="card shadow">
+        <div class="card-header bg-success text-white">
+            <h3 class="mb-0">Личный кабинет</h3>
+        </div>
+        <div class="card-body">
+            <h4>Добро пожаловать, <strong>@Model.UserLogin</strong>!</h4>
+            <p>Вы успешно авторизовались.</p>
+            <form method="post" asp-page-handler="Logout">
+                <button type="submit" class="btn btn-danger">Выйти</button>
+            </form>
+        </div>
+    </div>
+</div>

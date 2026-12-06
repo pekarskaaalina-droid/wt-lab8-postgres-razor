@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Wt8RazorPages_pekarskaya.Data;
-using Wt8RazorPages_pekarskaya.Models;
+using Wt12Auth_pekarskaya.Data;
+using Wt12Auth_pekarskaya.Models;
 
-namespace Wt8RazorPages_pekarskaya.Pages.Students;
+namespace Wt12Auth_pekarskaya.Pages.Students;
 
 public class IndexModel : PageModel
 {

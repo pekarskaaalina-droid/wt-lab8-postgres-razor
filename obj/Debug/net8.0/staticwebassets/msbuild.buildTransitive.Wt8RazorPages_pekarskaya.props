@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../buildMultiTargeting/Wt8RazorPages_pekarskaya.props" />
-</Project>

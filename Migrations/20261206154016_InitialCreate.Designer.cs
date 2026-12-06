@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
-using Wt8RazorPages_pekarskaya.Data;
+using Wt12Auth_pekarskaya.Data;
 
 #nullable disable
 
-namespace Wt8RazorPages_pekarskaya.Migrations
+namespace Wt12Auth_pekarskaya.Migrations
 {
     [DbContext(typeof(AppDbContext))]
     [Migration("20261206154016_InitialCreate")]
@@ -24,7 +24,7 @@ namespace Wt8RazorPages_pekarskaya.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("Wt8RazorPages_pekarskaya.Models.Student", b =>
+            modelBuilder.Entity("Wt12Auth_pekarskaya.Models.Student", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
